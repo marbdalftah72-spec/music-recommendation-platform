@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "music-recommendation-platform"
+version = "0.1.0"
+description = "Standard-library-only music recommendation platform: content-based and collaborative filtering, hybrid blending, playlist generation, analytics and reporting"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Ammar (AI Engineer)" }]
+dependencies = []
+
+[project.scripts]
+music-recommendation = "music_reco.cli:main"
+
+[tool.setuptools]
+packages = ["music_reco"]
