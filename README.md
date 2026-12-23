@@ -111,3 +111,40 @@ MIT — see [LICENSE](LICENSE).
 ![Music Recommendation Platform repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=music-recommendation-platform&theme=tokyonight&hide_border=true)
 
 [🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
+
+---
+
+## Project identity and evaluation
+
+<p align="center">
+  <img src="assets/logo.svg" alt="Music Recommendation Platform logo" width="160" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.9%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.9+" />
+  <img src="https://img.shields.io/badge/Tests-86_passing-2ea44f?style=for-the-badge&logo=githubactions&logoColor=white" alt="86 tests passing" />
+  <img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge&logo=creative-commons&logoColor=white" alt="MIT license" />
+</p>
+
+The logo shows a musical note wired to recommendation nodes: content-based
+filtering over audio features, collaborative filtering over ratings, and the
+hybrid blend that ranks the final list with explanations.
+
+### Measured strategy evaluation
+
+`python3 examples/evaluate.py` runs a deterministic leave-one-out check
+(32 hold-out cases over synthetic genre users on a 64-track seed catalog).
+Full method and reading notes: [docs/EVALUATION.md](docs/EVALUATION.md).
+
+| Strategy | Hit@5 | Hit@10 | MRR |
+|---|---:|---:|---:|
+| content | 1.000 | 1.000 | 0.268 |
+| collaborative | 0.156 | 0.344 | 0.095 |
+| popularity | 0.094 | 0.188 | 0.061 |
+| cold_start | 1.000 | 1.000 | 0.420 |
+| hybrid | 0.781 | 1.000 | 0.336 |
+
+### More
+
+- [Evaluation method](docs/EVALUATION.md) · [Contributing](CONTRIBUTING.md) · [Security policy](SECURITY.md)
+- [Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/) · [GitHub profile](https://github.com/marbdalftah72-spec)
